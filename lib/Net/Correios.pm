@@ -11,7 +11,7 @@ $Carp::Internal{ 'Net::Correios' }++;
 
 package Net::Correios;
 
-our $VERSION = '0.001';
+our $VERSION = '0.002';
 
 my %libs = (
   token        => 'Token',
@@ -293,11 +293,20 @@ este método diretamente.
 
 =head2 empresas
 
-TBD
+Retorna um objeto L<Net::Correios::Empresas> para consulta de contratos
+e serviços disponíveis.
 
 =head2 prepostagens
 
-TBD
+Retorna um objeto L<Net::Correios::Prepostagens> para consulta e criação
+de PLP/PPN (Pré-Postagens), emissão de rótulos (etiquetas) e geração de
+ Declaração de Conteúdo Eletrônica (DCe).
+
+=head2 manifestacao
+
+Retorna um objeto L<Net::Correios::Manifestacao> para cadastro/registro
+de manifestações nos Correios em caso de pedidos violados, devolvidos,
+não entregues, atrasados, etc.
 
 =head2 faturas
 
