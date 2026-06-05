@@ -23,6 +23,7 @@ my %libs = (
   prepostagens => 'Prepostagens',
   faturas      => 'Faturas',
   agencias     => 'Agencias',
+  manifestacao => 'Manifestacao',
 );
 
 # create lazy accessors.
