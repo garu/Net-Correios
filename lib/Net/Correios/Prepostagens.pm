@@ -139,5 +139,22 @@ sub declaracao_conteudo {
     return $parent->parse_response($res);
 }
 
+sub aviso_recebimento {
+    my ($self, $id) = @_;
+    die 'aviso_recebimento() espera um id de prepostagem' unless $id;
+
+    my $parent = $self->{parent};
+
+    # fazemos o pedido do token antes para garantirmos que temos
+    # os dados de contrato e DR dentro do objeto. É no-op se já fez.
+    $parent->access_token('cartao');
+
+    my $res = $parent->make_request(
+        'cartao',
+        'GET',
+        'prepostagem/v1/prepostagens/avisorecebimento/' . $id
+    );
+    return $parent->parse_response($res);
+}
 
 1;
