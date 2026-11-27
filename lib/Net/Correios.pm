@@ -11,7 +11,7 @@ $Carp::Internal{ 'Net::Correios' }++;
 
 package Net::Correios;
 
-our $VERSION = '0.004';
+our $VERSION = '0.005';
 
 my %libs = (
   token        => 'Token',
